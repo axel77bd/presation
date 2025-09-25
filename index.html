@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">Navbar</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="presentation.html">presentation</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Pricing</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <table class="table table-bordered table-striped">
+      <thead class="table-dark">
+        <tr>
+          <th scope="col">#</th>
+          <th scope="col">Commandes</th>
+          <th scope="col">Définition</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="table-primary">
+          <th scope="row">1</th>
+          <td>ls</td>
+          <td>savoir le contenu d'un repertoire</td>
+        </tr>
+        <tr class="table-info">
+          <th scope="row">2</th>
+          <td>ls -la</td>
+          <td>afficher le contenu d'un repertoire</td>
+        </tr>
+        <tr class="table-success">
+          <th scope="row">3</th>
+          <td>cd</td>
+          <td>changer de repertoire -- preciser le nom du repertoire--</td>
+        </tr>
+        <tr class="table-success">
+          <th scope="row">4</th>
+          <td>cd..</td>
+          <td>changer de repertoire -- retour en arriere--</td>
+        </tr>
+        <tr class="table-warning">
+          <th scope="row">5</th>
+          <td>git init</td>
+          <td>commande qui permet d'initialiser le versioning</td>
+        </tr>
+        <tr class="table-warning">
+          <th scope="row">6</th>
+          <td>git status</td>
+          <td>ou j'en suis dans mes sauvegardes</td>
+        </tr>
+        <tr class="table-secondary">
+          <th scope="row">7</th>
+          <td>.git</td>
+          <td>repertoire ou sont stockées les choses déjà vues</td>
+        </tr>
+        <tr class="table-danger">
+          <th scope="row">8</th>
+          <td>git commit -m</td>
+          <td>enregistrer un commit avec un message</td>
+        </tr>
+        <tr class="table-primary">
+          <th scope="row">9</th>
+          <td>git add .</td>
+          <td>tout sauvegarder</td>
+        </tr>
+        <tr class="table-primary">
+          <th scope="row">10</th>
+          <td>git add --nom du fichier--</td>
+          <td>sauvegarde un fichier spécifique</td>
+        </tr>
+        <tr class="table-info">
+          <th scope="row">11</th>
+          <td>chown</td>
+          <td>sert à changer le propriétaire</td>
+        </tr>
+        <tr class="table-info">
+          <th scope="row">12</th>
+          <td>-R</td>
+          <td>tout le contenu du repertoire</td>
+        </tr>
+        <tr class="table-secondary">
+          <th scope="row">13</th>
+          <td>login[]</td>
+          <td>identifiant de l'utilisateur</td>
+        </tr>
+        <tr class="table-success">
+          <th scope="row">14</th>
+          <td>su</td>
+          <td>changer d'utilisateur</td>
+        </tr>
+        <tr class="table-success">
+          <th scope="row">15</th>
+          <td>pwd</td>
+          <td>dire à quel niveau je suis</td>
+        </tr>
+        <tr class="table-warning">
+          <th scope="row">16</th>
+          <td>-m</td>
+          <td>message</td>
+        </tr>
+        <tr class="table-dark text-light">
+          <th scope="row">17</th>
+          <td>history</td>
+          <td>l'historique de toutes les commandes</td>
+        </tr>
+        <tr class="table-secondary">
+          <th scope="row">18</th>
+          <td>SHA-1</td>
+          <td>identifiant du commit</td>
+        </tr>
+        <tr class="table-primary">
+          <th scope="row">19</th>
+          <td>git log</td>
+          <td>voir toutes les sauvegardes du plus récent au moins récent</td>
+        </tr>
+        <tr class="table-danger">
+          <th scope="row">20</th>
+          <td>git stash save</td>
+          <td>retire ce qu'on a fait depuis le dernier commit tout en le gardant temporairement</td>
+        </tr>
+        <tr class="table-danger">
+          <th scope="row">21</th>
+          <td>git stash apply</td>
+          <td>remet tout ce qu'on a fait du git stash save</td>
+        </tr>
+      </tbody>
+    </table>
+    
+    <h1>Hello, world!</h1>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>
